@@ -1,0 +1,6 @@
+{
+  "name": "Apex Ride Inventory",
+  "description": "Offline engineering materials, parts, and stock transactions ledger for amusement ride manufacturing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

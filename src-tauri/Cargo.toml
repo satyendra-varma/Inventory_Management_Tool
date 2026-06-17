@@ -1,0 +1,22 @@
+[package]
+name = "apex-ride-mfg-inventory"
+version = "1.0.0"
+description = "Apex Ride Mfg Offline Inventory Core"
+authors = ["Apex Ride Mfg Engineering Team"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "apex_ride_mfg_inventory_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.0.0", features = [] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri-plugin-sql = { version = "2.0.0", features = ["sqlite"] }
+tauri-plugin-dialog = "2.0.0"
